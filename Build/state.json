@@ -18,45 +18,46 @@
     "alchemist": {
       "assets": [
         {
-          "name": "Alchemist-main-8dcb7031eb8f.zip",
+          "name": "Alchemist-main-318f33aa696f.zip",
+          "sha256": "30634719b1b0cbd7d930940d568c3dc7b24a5522503af283a2063e693598e9c5",
           "size": null,
           "type": "zip"
         }
       ],
       "html_url": "https://github.com/ppkantorski/Alchemist/tree/main",
       "repo": "ppkantorski/Alchemist",
-      "revision": "8dcb7031eb8f41aed0c545720039b5b15e5ed241",
+      "revision": "318f33aa696f7ee094c7cb714e32baa4b8660bff",
       "source_type": "github-branch-archive",
-      "updated_at": "2026-05-21T11:58:06+00:00",
+      "updated_at": "2026-12-14T14:54:43+00:00",
       "version": "main"
     },
     "atmosphere": {
       "assets": [
         {
-          "name": "atmosphere-1.12.2-master-4e3f37038+hbl-2.4.5+hbmenu-3.6.1.zip",
-          "sha256": "57d0019ff430af4b712899ff58fd341da8d9ed38159c51ade8e29fd42ecb2dda",
-          "size": 4772937,
+          "name": "atmosphere-1.12.3-master-5a18bc2f0+hbl-2.4.5+hbmenu-3.6.1.zip",
+          "sha256": "1620efbe44ac8a5544457fbfdf77f4aedb15fc24f11b8893ad0c16dc5ad52146",
+          "size": 4773348,
           "type": "zip"
         },
         {
           "name": "fusee.bin",
-          "sha256": "1ef8e019fcd6e6026f88075e8dc391f461614d915f4322af776c9903d42ff5ca",
-          "size": 112160,
+          "sha256": "db98505aa13e53f84db5e32f1c5be6fe14172ac2604f2a88102da685cf565f7a",
+          "size": 112288,
           "type": "file"
         }
       ],
-      "html_url": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.2",
+      "html_url": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.3",
       "repo": "Atmosphere-NX/Atmosphere",
-      "revision": "2026-11-11T00:09:15Z",
+      "revision": "2026-12-13T20:45:25Z",
       "source_type": "github-release",
-      "updated_at": "2026-11-13T15:49:29+00:00",
-      "version": "1.12.2"
+      "updated_at": "2026-12-14T14:54:33+00:00",
+      "version": "1.12.3"
     },
     "dbi": {
       "assets": [
         {
           "name": "DBI.nro",
-          "sha256": "816db30d9ccc88e3a1cdc6e294ae71ba92b101628437ecddc94d9168fb1aa319",
+          "sha256": "4c53bfb61b32f129abd5e1d1ac9c5e72533feef41017b8113c93286bd59b8932",
           "size": 16637485,
           "type": "file"
         },
@@ -69,24 +70,25 @@
       ],
       "html_url": "https://github.com/rashevskyv/DBIPatcher/releases/tag/921",
       "repo": "rashevskyv/DBIPatcher",
-      "revision": "2026-11-05T09:40:28Z",
+      "revision": "2026-12-09T18:35:25Z",
       "source_type": "github-release",
-      "updated_at": "2026-11-11T18:42:35+00:00",
+      "updated_at": "2026-12-14T14:54:41+00:00",
       "version": "921"
     },
     "easy-setup": {
       "assets": [
         {
-          "name": "Easy-setup-main-e87d8f279411.zip",
+          "name": "Easy-setup-main-70d04be81bb0.zip",
+          "sha256": "ed642e469ccd5329807c327718f5de6d9cbc78d2a032909c4cbfe99663513c01",
           "size": null,
           "type": "zip"
         }
       ],
       "html_url": "https://github.com/dominatorul/Easy-setup/tree/main",
       "repo": "dominatorul/Easy-setup",
-      "revision": "e87d8f2794115afbc84131e4a4a2c471f95f334a",
+      "revision": "70d04be81bb0213b45b3d4e25f9bd29c7eeb7a69",
       "source_type": "github-branch-archive",
-      "updated_at": "2026-11-11T17:53:19+00:00",
+      "updated_at": "2026-12-14T14:54:44+00:00",
       "version": "main"
     },
     "fpslocker": {
@@ -107,49 +109,50 @@
     "fpslocker-patches": {
       "assets": [
         {
-          "name": "FPSLocker-Warehouse-v4-371ff5200e17.zip",
-          "sha256": "8f4063275a0cd6a3d9512e3d14fc24188fff91bc8d53c77843493120fcaa3f49",
+          "name": "FPSLocker-Warehouse-v4-a37598dc361b.zip",
+          "sha256": "ed1eefa4a19b72eaa9c43f26eae55e34aa7a57c12da12fdb94ed174c66155101",
           "size": null,
           "type": "zip"
         }
       ],
       "html_url": "https://github.com/masagrator/FPSLocker-Warehouse/tree/v4",
       "repo": "masagrator/FPSLocker-Warehouse",
-      "revision": "371ff5200e170169858b697f8da2daf7b9853877",
+      "revision": "a37598dc361bed16adf23cd5462f27b9e92eadbf",
       "source_type": "github-branch-archive",
-      "updated_at": "2026-11-13T15:49:32+00:00",
+      "updated_at": "2026-12-14T14:54:38+00:00",
       "version": "v4"
     },
     "hekate": {
       "assets": [
         {
-          "name": "hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
-          "size": 895993,
+          "name": "hekate_ctcaer_6.5.6_Nyx_1.9.5.zip",
+          "sha256": "879d539350d830c6afb4d8f6baf5a7c604dc63c162899074e38441a663a47cf7",
+          "size": 896231,
           "type": "zip"
         }
       ],
-      "html_url": "https://github.com/CTCaer/hekate/releases/tag/v6.5.5",
+      "html_url": "https://github.com/CTCaer/hekate/releases/tag/v6.5.6",
       "repo": "CTCaer/hekate",
-      "revision": "2026-11-11T17:43:46Z",
+      "revision": "2026-12-13T16:37:21Z",
       "source_type": "github-release",
-      "updated_at": "2026-11-11T17:53:12+00:00",
-      "version": "v6.5.5"
+      "updated_at": "2026-12-14T14:54:33+00:00",
+      "version": "v6.5.6"
     },
     "horizon-oc": {
       "assets": [
         {
           "name": "dist_ext.zip",
-          "sha256": "19bb95f5737840a302013e5f73afaced61a1de131e8d59bb581495d29d6609b2",
-          "size": 9214252,
+          "sha256": "14e1ef9b23d4c34dd15b94b340d2bf01577327eb890a73ac21c21001ad3ff223",
+          "size": 9331796,
           "type": "zip"
         }
       ],
-      "html_url": "https://github.com/Horizon-OC/Horizon-OC/releases/tag/2.6.1",
+      "html_url": "https://github.com/Horizon-OC/Horizon-OC/releases/tag/2.6.2",
       "repo": "Horizon-OC/Horizon-OC",
-      "revision": "2026-11-12T12:01:44Z",
+      "revision": "2026-12-13T17:25:58Z",
       "source_type": "github-release",
-      "updated_at": "2026-11-13T15:49:30+00:00",
-      "version": "2.6.1"
+      "updated_at": "2026-12-14T14:54:34+00:00",
+      "version": "2.6.2"
     },
     "lightning": {
       "assets": [
@@ -275,21 +278,23 @@
       "assets": [
         {
           "name": "ovlmenu.ovl",
-          "size": 1077308,
+          "sha256": "54ac4154ea5412df8f72d3620eeb74cdf56d1ade5b15a4aa48f952bb4cd62305",
+          "size": 1175612,
           "type": "file"
         },
         {
           "name": "sdout.zip",
-          "size": 937392,
+          "sha256": "560ad5eb67069744d035bbd7b3d474fc6b56d2ce4446cc8177f71a9aa22298bc",
+          "size": 1010222,
           "type": "zip"
         }
       ],
-      "html_url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.5.4",
+      "html_url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5",
       "repo": "ppkantorski/Ultrahand-Overlay",
-      "revision": "2026-11-08T17:45:44Z",
+      "revision": "2026-12-06T14:40:25Z",
       "source_type": "github-release",
-      "updated_at": "2026-11-11T17:53:15+00:00",
-      "version": "v2.5.4"
+      "updated_at": "2026-12-14T14:54:39+00:00",
+      "version": "v2.6.5"
     }
   },
   "version": 1
