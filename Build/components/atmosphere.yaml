@@ -11,7 +11,7 @@ source:
   # comes from Horizon OC and must match this Atmosphere version (a mismatch
   # boots to a black screen). Bump only together with a HOC release built for
   # the new AMS, and update `requires` in horizon-oc.yaml (enforced).
-  release: "1.12.2"
+  release: "1.12.3"
 assets:
   - pattern: "atmosphere-*.zip"
     type: "zip"

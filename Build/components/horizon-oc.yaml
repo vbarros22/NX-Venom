@@ -19,6 +19,9 @@ requires:
       # 2.6.1 was rebuilt on 2026-11-12 against AMS 1.12.2 (hocate 6.5.5),
       # after upstream issue #120 (black screen on sleep with 1.12.2).
       "2.6.1": "1.12.2"
+      # 2.6.2 was rebuilt on 2026-12-13 after AMS 1.12.3 (2026-12-11, basic
+      # 23.6.0 support): new exosphere.bin, hocate 6.5.6.
+      "2.6.2": "1.12.3"
 assets:
   - pattern: "dist_ext.zip"
     type: "zip"
